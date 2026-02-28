@@ -1,0 +1,110 @@
+body {
+    background-color: #f0f2f5;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+#header { 
+    text-align: center;
+    margin-left: -185px;
+}
+.nom{
+    font-family: "Roboto Mono", monospace;
+    font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+  font-size:55px;
+}
+.prenom{
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 300;
+    font-size: 40px;
+}
+
+#header h1 {
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+/* align item aligne les blocs en haut */
+.sepbloc {
+    display: flex;
+    gap: 80px;
+align-items: flex-start;
+}
+
+
+.nasa{
+font-size: 20px;
+font-weight: bold;
+margin-left: 5px;
+}
+
+.mito{
+    font-size: 6px;
+}
+
+.ap{ font-family: "Roboto Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+    
+}
+
+.exp{
+    margin-top: 50px;
+   font-family: "Roboto Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+
+
+#mainleft {
+    flex:1;
+    max-width: 350px;
+    border: 2px solid #353432;
+    padding: 20px;
+    border-radius: 15px;
+    background-color: white;
+    margin-top: 20px;
+
+    
+}
+
+/* ce display pour que la bordure ne depaasse pas du contact  */
+#mainleft h2 {
+    display: inline-block;    
+    border-radius: 5px;
+    background-color: #353432;
+    color: white;             
+    margin: 0;        
+    padding: 10px 20px;        
+    text-align: left;
+    text-transform: uppercase;
+    margin-top: 20px;
+    overflow: hidden;  
+}
+.scola{
+   font-family: "Roboto Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+letter-spacing: 0.02em;
+word-spacing: 0.1em;
+}
+
+
+
+
+#mainright{
+margin-top: 25px;
+
+
+
+}
+a {
+   
+}
+
